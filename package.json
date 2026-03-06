@@ -1,0 +1,23 @@
+{
+  "name": "ai-seo-video",
+  "version": "1.0.0",
+  "description": "Cyberpunk anime AI SEO explainer video for LinkedIn",
+  "scripts": {
+    "start": "remotion preview src/Root.tsx",
+    "build": "remotion render src/Root.tsx AISEOVideo out/ai-seo-linkedin.mp4 --codec h264 --browser-executable \"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+    "studio": "remotion preview src/Root.tsx"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.242",
+    "@remotion/google-fonts": "^4.0.242",
+    "@remotion/transitions": "^4.0.242",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.3.3"
+  }
+}
